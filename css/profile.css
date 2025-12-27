@@ -1,0 +1,134 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f3f4f6;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    background: #4ade80;
+    color: #fff;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+#nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+#nav-links li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#nav-links li a:hover {
+    color: #065f46;
+}
+
+.profile-nav {
+    color: #fff;
+}
+
+.hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Profile Wrapper */
+.profile-wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 50px 20px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.profile-card .avatar img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.user-name {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #1f2937;
+}
+
+.user-email {
+    margin-bottom: 20px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Task Stats */
+.task-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.stat h3 {
+    font-size: 20px;
+    color: #1f2937;
+}
+
+.stat p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #4ade80;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+    }
+
+    #nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .profile-nav {
+        display: none;
+    }
+}
